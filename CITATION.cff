@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use these tools in your research or teaching, please cite them as below, together with the data sources they rely on."
+type: software
+title: "energyplus-tools: Python Tools for EnergyPlus Building Energy Simulation"
+abstract: >-
+  A collection of Python tools, tested with EnergyPlus 25.2.0, that make
+  EnergyPlus simulations easier to prepare and to check. The first tool,
+  igdb_glazing_library, reads the glass library of Berkeley Lab WINDOW, which
+  holds the International Glazing Database (IGDB), and builds an EnergyPlus
+  library of glazing layers (WindowMaterial:Glazing with spectral-average
+  properties). It checks the physical consistency of every layer, flags
+  switchable states and composite or insulating layers, adds reversed copies of
+  coated layers and writes a searchable index. The repository contains code
+  only: each user generates the library from their own WINDOW installation.
+authors:
+  - family-names: "Ramos Ruiz"
+    given-names: "Germán"
+    affiliation: "Universidad de Navarra, School of Architecture, Department of Building Construction, Services and Structures"
+    orcid: "https://orcid.org/0000-0002-6585-2197"
+version: "0.1.0"
+date-released: 2026-12-09
+repository-code: "https://github.com/GermanRR/energyplus-tools"
+license: Apache-2.0
+keywords:
+  - EnergyPlus
+  - Building energy simulation
+  - Glazing
+  - Windows
+  - International Glazing Database (IGDB)
+  - Berkeley Lab WINDOW
+  - WindowMaterial:Glazing
+  - Optical properties
+references:
+  - type: database
+    title: "International Glazing Database (IGDB)"
+    authors:
+      - name: "Lawrence Berkeley National Laboratory"
+    url: "https://windows.lbl.gov/igdb-downloads"
+    license: CC-BY-ND-4.0
+# If you later archive a release in Zenodo, add its DOI:
+# doi: "10.5281/zenodo.XXXXXXX"
