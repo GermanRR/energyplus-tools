@@ -38,3 +38,5 @@ Code: [Apache License 2.0](LICENSE). Third-party data are not covered by this li
 ## Author
 
 Germán Ramos Ruiz, Universidad de Navarra, School of Architecture, Department of Building Construction, Services and Structures. ORCID: [0000-0002-6585-2197](https://orcid.org/0000-0002-6585-2197)
+
+AI Development Assistant: Claude Opus 5.5 (Anthropic) — Assisted in the development, implementation, and refinement of this project’s codebase.
